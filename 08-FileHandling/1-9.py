@@ -3,11 +3,12 @@
 #
 
 # Employee List
-file_name = 'it_company.txt'
+file_name = 'it_company.csv'
 
 # Position
 job_title = 'Software Engineer'
 
 with open(file_name) as file:
-   for line in file:
-         print .
+   for line in file.read().splitlines():
+      if job_title in line:
+         print(line)
